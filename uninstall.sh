@@ -23,4 +23,7 @@ if [ -d "$INSTALL_DIR" ]; then
     echo "✅ Installation files removed (~/.macos-eye-care-automation)."
 fi
 
+rm "$LABEL.plist" 2>/dev/null
+rm "$HOME/$LABEL.plist" 2>/dev/null
+
 echo "Done! Your system is clean."

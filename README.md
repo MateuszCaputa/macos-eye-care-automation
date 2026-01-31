@@ -1,5 +1,9 @@
 # 🌳 macOS Eye Care Automation
 
+![License](https://img.shields.io/github/license/MateuszCaputa/macos-eye-care-automation)
+![Stars](https://img.shields.io/github/stars/MateuszCaputa/macos-eye-care-automation)
+![Maintained](https://img.shields.io/badge/Maintained%3F-yes-green.svg)
+
 A lightweight, background-persistent utility for macOS to help prevent eye strain. Following the 20-20-20 rule: Every **20 minutes**, the system reminds you to look at something **20 feet away** for **20 seconds**.
 
 ## ✨ Features

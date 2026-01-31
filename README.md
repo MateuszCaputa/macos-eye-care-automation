@@ -21,8 +21,8 @@ Paste this into your terminal:
 
 ### Option 2: Manual Install
 
-1. Clone the repository.
-2. Run the setup script:
+1. Clone the repository to your local machine.
+2. Run the setup script from the project folder:
 
 ```bash
 chmod +x setup.sh
@@ -31,17 +31,22 @@ chmod +x setup.sh
 
 ## 🔐 Permissions
 
-On the first run, macOS MIGHT ask for permission for "bash" or "Terminal" to control "System Events". This is required to display the interactive dialog boxes. Please click Allow.
+On the first run, macOS MIGHT ask for permission for `bash` or `Terminal` to control `System Events`. This is required to display the interactive dialog boxes. Please click Allow.
 
 ## 🔴 Uninstallation
 
-To stop the service and remove all related files:
+To stop the service and remove all related files, run the uninstaller:
 
 ```bash
-chmod +x uninstall.sh
-./uninstall.sh
+chmod +x ~/.macos-eye-care-automation/uninstall.sh
+~/.macos-eye-care-automation/uninstall.sh
 ```
 
 ## 🛠️ Configuration
 
-The default is set to 20 minutes (sleep 1200). To change this, edit the sleep value at the top of reminder.sh and run ./setup.sh again to apply changes.
+The default reminder interval is set to 20 minutes (sleep 1200). To customize this:
+
+1. Edit the sleep value at the top of your local `reminder.sh` file.
+2. Run `./setup.sh` from the repository folder to sync the changes to your system.
+
+_Note_: This updates the script in `~/.macos-eye-care-automation` and reloads the background service automatically.
